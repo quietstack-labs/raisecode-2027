@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RaiseCode 2027 — Are You Underpaid? Salary Leverage Decoder &amp; Negotiation Playbook</title>
+  <meta name="description" content="Decode your 2027 market-value gap, 5-year compounding pay loss, and salary negotiation archetype in 60 seconds. Export a privacy-safe shareable dossier card + get the full 2027 Raise Playbook." />
+  <meta property="og:title" content="RaiseCode 2027 — Decode Your 2027 Market Value &amp; Raise Leverage" />
+  <meta property="og:description" content="Free 60-second underpaid gap calculator, 8 negotiation archetypes, custom opener script, and privacy-masked shareable dossier card." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="peerBanner" class="peer-banner" hidden>
+    <div class="wrap peer-banner-inner">
+      <span id="peerText"></span>
+      <a href="#diagnostic" style="color:#E7C986;text-decoration:underline;" data-i18n="peerCta">Run your own 60s audit ↓</a>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">RaiseCode 2027</span>
+        <span class="brand-tag" data-i18n="brandTag">Comp &amp; Leverage Dossier</span>
+      </a>
+      <div class="controls-top">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" id="btnLangEn">EN</button>
+          <button type="button" class="lang-btn" id="btnLangKo">한국어</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="kicker">2027 Performance Review &amp; Merit Cycle Edition</p>
+        <div class="hero-grid">
+          <div>
+            <h1 data-i18n="heroTitle">Find out how much money you're leaving on the table in 2027.</h1>
+            <p class="hero-sub" data-i18n="heroSub">
+              A 60-second private-banking style compensation audit. Calculate your estimated underpaid gap, 5-year compounding loss, negotiation archetype, and exact opener script—100% client-side, zero data uploaded.
+            </p>
+          </div>
+          <aside class="hero-ledger" aria-label="Key facts">
+            <div class="ledger-row">
+              <span data-i18n="ledger1Label">Audit runtime</span>
+              <strong data-i18n="ledger1Val">60 sec · 100% local</strong>
+            </div>
+            <div class="ledger-row">
+              <span data-i18n="ledger2Label">Archetype matrix</span>
+              <strong data-i18n="ledger2Val">8 Leverage Profiles</strong>
+            </div>
+            <div class="ledger-row">
+              <span data-i18n="ledger3Label">Shareable cards</span>
+              <strong data-i18n="ledger3Val">9:16 &amp; 16:9 PNG (Masked)</strong>
+            </div>
+            <div class="ledger-row">
+              <span data-i18n="ledger4Label">Full 2027 Playbook Kit</span>
+              <strong class="accent">$7.20 <small style="font-weight:500;color:#57534B;">(CYBER40)</small></strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap workspace" id="diagnostic">
+      <!-- Left: Input Form -->
+      <form class="panel" id="auditForm" novalidate>
+        <div class="panel-header">
+          <h2 class="panel-title" data-i18n="formTitle">Compensation Profile</h2>
+          <span class="panel-step" data-i18n="formStep">Private · Browser Only</span>
+        </div>
+
+        <div class="currency-tabs" role="group" aria-label="Currency">
+          <button type="button" class="currency-tab active" id="curUsd">USD ($ / yr)</button>
+          <button type="button" class="currency-tab" id="curKrw">KRW (만원 / 년)</button>
+        </div>
+
+        <div class="field">
+          <label for="track" data-i18n="labelTrack">Role Track</label>
+          <select id="track"></select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="level" data-i18n="labelLevel">Experience Level</label>
+            <select id="level"></select>
+          </div>
+          <div class="field">
+            <label for="tier" data-i18n="labelTier">Market Tier</label>
+            <select id="tier"></select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="currentPay" id="labelCurrentPay">Current Total Cash ($ / yr)</label>
+            <input type="number" id="currentPay" value="112000" min="1000" step="1000" required />
+          </div>
+          <div class="field">
+            <label for="monthsSinceRaise" data-i18n="labelMonths">Months Since Last Raise</label>
+            <input type="number" id="monthsSinceRaise" value="16" min="0" max="60" step="1" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label data-i18n="labelSignals">Active Leverage Signals (Check all that apply)</label>
+          <div class="signals-grid">
+            <label class="signal-item">
+              <input type="checkbox" id="sigWin" checked />
+              <span class="signal-text">
+                <strong data-i18n="sigWinTitle">Quantified Revenue / Cost Win</strong>
+                <span data-i18n="sigWinSub">Shipped work that measurably grew revenue, saved budget, or cut hours</span>
+              </span>
+            </label>
+            <label class="signal-item">
+              <input type="checkbox" id="sigDep" checked />
+              <span class="signal-text">
+                <strong data-i18n="sigDepTitle">High Team / Manager Dependency</strong>
+                <span data-i18n="sigDepSub">Core systems, clients, or deadlines would stall if you left next month</span>
+              </span>
+            </label>
+            <label class="signal-item">
+              <input type="checkbox" id="sigExt" />
+              <span class="signal-text">
+                <strong data-i18n="sigExtTitle">External Market Demand</strong>
+                <span data-i18n="sigExtSub">Recruiter outreach, active interviews, or competing offer benchmarks</span>
+              </span>
+            </label>
+            <label class="signal-item">
+              <input type="checkbox" id="sigSkill" />
+              <span class="signal-text">
+                <strong data-i18n="sigSkillTitle">Scarce AI / Domain Skillset</strong>
+                <span data-i18n="sigSkillSub">Hard-to-hire technical, regulatory, or revenue specialization</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary" data-i18n="btnDecode">Decode My 2027 Leverage →</button>
+      </form>
+
+      <!-- Right: Live Dossier Output -->
+      <section class="panel dossier" id="resultPanel" aria-live="polite">
+        <div class="dossier-meta">
+          <span class="archetype-code" id="resCode">RC-03</span>
+          <span data-i18n="dossierStamp">2027 LEVERAGE DOSSIER</span>
+        </div>
+
+        <h2 class="archetype-name" id="resName">The Silent Backbone</h2>
+        <p class="archetype-tagline" id="resTagline"></p>
+
+        <div class="kpi-strip">
+          <div class="kpi-cell">
+            <div class="kpi-label" data-i18n="kpiScore">Leverage Score</div>
+            <div class="kpi-value" id="resScore">78/100</div>
+            <div class="kpi-sub" id="resMarketPos">85% of p50</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-label" data-i18n="kpiGap">Est. Annual Gap</div>
+            <div class="kpi-value accent" id="resGap">$22,000</div>
+            <div class="kpi-sub" id="resFiveYr">5-yr loss: $131,000</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-label" data-i18n="kpiAsk">2027 Target Ask</div>
+            <div class="kpi-value green" id="resAsk">+14%–22%</div>
+            <div class="kpi-sub" id="resBand">p50–p75 target</div>
+          </div>
+        </div>
+
+        <div class="band-box">
+          <div class="band-head">
+            <span data-i18n="bandLabel">Current Pay vs. Market p50–p75 Band</span>
+            <strong id="resBandNumbers"></strong>
+          </div>
+          <div class="band-track">
+            <div class="band-fill underpaid" id="bandFill" style="width:70%;"></div>
+          </div>
+        </div>
+
+        <div class="diagnosis-list">
+          <div class="diag-item">
+            <span class="diag-label" data-i18n="diagSummary">Executive Readout</span>
+            <div id="resSummary"></div>
+          </div>
+          <div class="diag-item warn">
+            <span class="diag-label" data-i18n="diagMistake">Fatal Mistake to Avoid</span>
+            <div id="resMistake"></div>
+          </div>
+          <div class="diag-item action">
+            <span class="diag-label" data-i18n="diagMove">Recommended 2027 Move</span>
+            <div id="resMove"></div>
+          </div>
+        </div>
+
+        <div class="script-box">
+          <div class="script-head">
+            <span data-i18n="scriptTitle">Free Tailored Raise Opener</span>
+            <button type="button" class="btn-secondary" id="btnCopyScript" style="padding:4px 10px;" data-i18n="btnCopy">Copy</button>
+          </div>
+          <p class="script-quote" id="resOpener"></p>
+        </div>
+
+        <div class="share-box">
+          <label class="privacy-toggle">
+            <input type="checkbox" id="maskSalary" checked />
+            <span data-i18n="maskLabel">Privacy Mode: Hide exact salary on exported PNG cards (show Score, Archetype &amp; % Gap only)</span>
+          </label>
+          <div class="btn-row">
+            <button type="button" class="btn-secondary" id="btnCard916" data-i18n="btn916">Download 9:16 Card</button>
+            <button type="button" class="btn-secondary" id="btnCard169" data-i18n="btn169">Download 16:9 Card</button>
+            <button type="button" class="btn-secondary" id="btnShareLink" data-i18n="btnShare">Copy Peer Link</button>
+          </div>
+          <div class="copy-toast" id="copyToast" role="status"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Paid Upsell Offer -->
+    <section class="offer" id="playbook">
+      <div class="wrap offer-grid">
+        <div>
+          <p class="kicker" data-i18n="offerKicker">The Complete 2027 Execution Bundle</p>
+          <h2 data-i18n="offerTitle">Turn a 60-second diagnosis into +$6,000 to +$20,000 in 2027 cash.</h2>
+          <p class="hero-sub" data-i18n="offerSub">
+            One awkward conversation costs professionals $10,000+ every year. Get the exact word-for-word playbook, objection scripts, and financial comparison workbook built for Q1 2027 reviews.
+          </p>
+          <ul class="deliverables-list">
+            <li><span class="num">01</span><span data-i18n="deliv1"><strong>RaiseCode 2027 Editorial Playbook (PDF)</strong> — All 8 archetypes, 30-day pre-review campaign, counter-offer math &amp; 10 manager objection rebuttals.</span></li>
+            <li><span class="num">02</span><span data-i18n="deliv2"><strong>4-Sheet Total Comp &amp; 5-Year Loss Workbook (Excel / Google Sheets)</strong> — Auto-calculating underpaid gap, offer comparison, Brag-Doc ROI log &amp; tracker.</span></li>
+            <li><span class="num">03</span><span data-i18n="deliv3"><strong>48 Copy-Paste Negotiation Scripts (Notion / CSV, EN + KO)</strong> — Email, Slack, 1:1 opener, frozen-budget pivot, equity &amp; remote-work trade-offs.</span></li>
+            <li><span class="num">04</span><span data-i18n="deliv4"><strong>1-Page Pre-Meeting Desk Cheat Sheet (PDF)</strong> — Keep open during live calls so you never fold under pressure.</span></li>
+          </ul>
+        </div>
+        <aside class="price-card">
+          <span class="cyber-pill" data-i18n="cyberPill">Cyber Week 40% Off · Code CYBER40</span>
+          <div class="price-line">
+            <span class="price-now">$7.20</span>
+            <span class="price-was">$12</span>
+          </div>
+          <p class="roi-note" data-i18n="roiNote">One-time purchase · Instant ZIP download (PDF + XLSX + CSV) · EN &amp; KO bilingual scripts included.</p>
+          <a id="buyCta" class="cta-link" href="https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40" target="_blank" rel="noopener noreferrer" data-i18n="buyCta">
+            Get the Full 2027 Raise Playbook Kit →
+          </a>
+          <p class="guarantee" data-i18n="guarantee">Secure Gumroad checkout · Instant files · Zero subscriptions</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="footer-grid">
+      <div><strong>QuietStack Labs</strong> · RaiseCode 2027</div>
+      <div class="footer-links">
+        <a href="https://quietstack-labs.github.io/fatecard-2027/" target="_blank" rel="noopener">FateCard 2027</a>
+        <a href="https://quietstack-labs.github.io/lovecode-2027/" target="_blank" rel="noopener">LoveCode 2027</a>
+        <a href="https://quietstack-labs.github.io/planner-2027/" target="_blank" rel="noopener">2027 Life &amp; Money Planner</a>
+      </div>
+    </div>
+    <p class="disclaimer" data-i18n="disclaimer">
+      Methodology Note: Benchmark ranges are directional market-band models for educational &amp; negotiation preparation purposes, not formal financial or legal advice. All inputs stay strictly inside your browser; zero compensation data is transmitted or stored.
+    </p>
+  </footer>
+
+  <canvas id="cardCanvas" hidden></canvas>
+  <script src="config.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
