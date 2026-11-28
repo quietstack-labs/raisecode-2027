@@ -50,6 +50,7 @@
       btn169: "Download 16:9 Card",
       btnShare: "Copy Peer Link",
       btnShareX: "Share on X ↗",
+      btnShareThreads: "Share on Threads ↗",
       offerKicker: "The Complete 2027 Execution Bundle",
       offerTitle: "Turn a 60-second diagnosis into +$6,000 to +$20,000 in 2027 cash.",
       offerSub: "One awkward conversation costs professionals $10,000+ every year. Get the exact word-for-word playbook, objection scripts, and financial comparison workbook built for Q1 2027 reviews.",
@@ -113,6 +114,7 @@
       btn169: "16:9 피드 카드 저장",
       btnShare: "동료 비교 링크 복사",
       btnShareX: "X에 결과 공유 ↗",
+      btnShareThreads: "Threads에 공유 ↗",
       offerKicker: "2027 연봉협상 실전 실행 번들",
       offerTitle: "60초 진단을 2027년 연봉 +600만~2,000만 원 인상으로 바꾸세요.",
       offerSub: "준비 없는 10분 면담이 매년 수백만~수천만 원의 복리 손실을 만듭니다. 2027 연봉협상·카운터오퍼 실전 스크립트 48종과 총보상 계산 워크북을 한 번에 확보하세요.",
@@ -177,6 +179,7 @@
     btnCard169: document.getElementById("btnCard169"),
     btnShareLink: document.getElementById("btnShareLink"),
     btnShareX: document.getElementById("btnShareX"),
+    btnShareThreads: document.getElementById("btnShareThreads"),
     copyToast: document.getElementById("copyToast"),
     buyCta: document.getElementById("buyCta"),
     peerBanner: document.getElementById("peerBanner"),
@@ -547,6 +550,21 @@
         ? `내 2027 연봉 협상 레버리지: ${arch} (${score}점) — 60초 무료 시장가치 진단`
         : `My 2027 RaiseCode salary leverage: ${arch} (Score ${score}/100) — check your underpaid gap in 60s`;
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, "_blank", "noopener,noreferrer");
+    });
+  }
+
+  if (els.btnShareThreads) {
+    els.btnShareThreads.addEventListener("click", () => {
+      if (!state.lastResult) return;
+      const base = Config.siteUrl || window.location.origin + window.location.pathname;
+      const url = `${base}?${Engine.encodeShareParams(state.lastResult)}`;
+      const r = state.lastResult;
+      const arch = (r.archetype && (r.archetype.name?.[state.lang] || r.archetype.name?.en || r.archetype.title?.[state.lang] || r.archetype.title?.en)) || r.archetypeId || "2027 RaiseCode";
+      const score = r.leverageScore ?? r.score ?? "";
+      const text = state.lang === "ko"
+        ? `내 2027 연봉 협상 레버리지: ${arch} (${score}점) — 60초 무료 시장가치 진단 ${url}`
+        : `My 2027 RaiseCode salary leverage: ${arch} (Score ${score}/100) — check your underpaid gap in 60s ${url}`;
+      window.open(`https://www.threads.net/intent/post?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
     });
   }
 
