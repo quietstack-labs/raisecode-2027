@@ -571,10 +571,84 @@
   if (Config.buyUrl && els.buyCta) {
     els.buyCta.href = Config.buyUrl;
   }
+  const starterCtaEl = document.getElementById("starterCta");
+  if (Config.starterKitUrl && starterCtaEl) {
+    starterCtaEl.href = Config.starterKitUrl;
+  }
+
+  // EXP-03: Interactive Peek Inside the Kit (Comp Calc + 1p Desk Sheet + Verbatim Scripts)
+  let rcBump = 0.14;
+  function renderRcPeekCalc() {
+    const baseInput = document.getElementById("rcPeekBase");
+    if (!baseInput) return;
+    const base = Number(baseInput.value) || 120000;
+    const yr1 = Math.round(base * rcBump);
+    // 5-year compounding gain assuming 5% baseline annual merit growth
+    let yr5 = 0;
+    for (let y = 0; y < 5; y++) yr5 += yr1 * Math.pow(1.05, y);
+    yr5 = Math.round(yr5);
+    const monthlyNet = Math.round((yr1 * 0.75) / 12);
+    const roi = Math.round(yr1 / 7.2);
+    document.getElementById("rcPeekBaseVal").textContent = `$${base.toLocaleString("en-US")}`;
+    document.getElementById("rcPeekYr1").textContent = `+$${yr1.toLocaleString("en-US")}`;
+    document.getElementById("rcPeekYr5").textContent = `+$${yr5.toLocaleString("en-US")}`;
+    document.getElementById("rcPeekMo").textContent = `+$${monthlyNet.toLocaleString("en-US")}/mo`;
+    document.getElementById("rcPeekRoi").textContent = `${roi.toLocaleString("en-US")}×`;
+  }
+
+  function syncRcPeekI18n() {
+    const isKo = state.lang === "ko";
+    const set = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
+    set("rcPeekEyebrow", isKo ? "키트 내부 미리보기 · 1페이지 인터랙티브 샘플" : "PEEK INSIDE THE KIT · LIVE 1-PAGE SAMPLE PREVIEW");
+    set("rcTabCalc", isKo ? "01 · 보상 계산기 XLSX" : "01 · Comp Calc XLSX");
+    set("rcTabSheet", isKo ? "02 · 1페이지 미팅 치트시트" : "02 · 1-Page Desk Sheet");
+    set("rcTabScripts", isKo ? "03 · 한·영 협상 스크립트" : "03 · Verbatim EN/KO Scripts");
+    set("rcStarterOr", isKo ? "또는 $0+ 무료 스타터로 먼저 시작 ($5 권장)" : "OR START FREE ($0+ PWYW · $5 SUGGESTED)");
+    set("starterCta", isKo ? "$0+ 무료 스타터 키트 받기 (XLSX + 1p PDF) →" : "Get $0+ Free Starter Kit (XLSX + 1p PDF) →");
+    set("rcStarterNote", isKo ? "잠금 수식 10-오퍼 사이드인컴 계산기 + 48시간 런칭 시트 · 연봉 협상과 병행하는 수익 레버리지." : "Locked 10-Offer Side-Income Calculator + 48H Launch Sheet · Build backup leverage while negotiating your raise.");
+  }
+
+  document.querySelectorAll("[data-rc-tab]").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.getAttribute("data-rc-tab");
+      document.querySelectorAll("[data-rc-tab]").forEach((b) => {
+        const active = b.getAttribute("data-rc-tab") === target;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      const map = { calc: "rcPaneCalc", sheet: "rcPaneSheet", scripts: "rcPaneScripts" };
+      Object.entries(map).forEach(([k, id]) => {
+        const pane = document.getElementById(id);
+        if (pane) pane.hidden = k !== target;
+      });
+    });
+  });
+
+  document.querySelectorAll(".rc-preset").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      rcBump = Number(btn.getAttribute("data-bump")) || 0.14;
+      document.querySelectorAll(".rc-preset").forEach((b) => b.classList.toggle("active", b === btn));
+      renderRcPeekCalc();
+    });
+  });
+
+  const rcBaseSlider = document.getElementById("rcPeekBase");
+  if (rcBaseSlider) rcBaseSlider.addEventListener("input", renderRcPeekCalc);
+
+  document.querySelectorAll(".rc-mini-copy").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      copyText(btn.getAttribute("data-rc-copy") || "", I18N[state.lang].copiedScript);
+    });
+  });
+
+  if (els.btnLangEn) els.btnLangEn.addEventListener("click", syncRcPeekI18n);
+  if (els.btnLangKo) els.btnLangKo.addEventListener("click", syncRcPeekI18n);
 
   // Initial currency & default input sync
   els.curUsd.classList.toggle("active", state.currency === "USD");
   els.curKrw.classList.toggle("active", state.currency === "KRW");
   els.currentPay.value = state.currency === "KRW" ? 7200 : 142000;
   applyI18n();
+  renderRcPeekCalc();
+  syncRcPeekI18n();
 })();

@@ -247,35 +247,105 @@
             <li><span class="num">03</span><span data-i18n="deliv3"><strong>48 Copy-Paste Negotiation Scripts (Notion / CSV, EN + KO)</strong> — Email, Slack, 1:1 opener, frozen-budget pivot, equity &amp; remote-work trade-offs.</span></li>
             <li><span class="num">04</span><span data-i18n="deliv4"><strong>1-Page Pre-Meeting Desk Cheat Sheet (PDF)</strong> — Keep open during live calls so you never fold under pressure.</span></li>
           </ul>
-          <details class="kit-preview" open>
-            <summary data-umami-event="kit-preview">Peek Inside the Instant ZIP — Verbatim Script Excerpts (3 of 48 EN/KO)</summary>
-            <div class="kit-preview-body">
+          <!-- EXP-03: Inline Interactive Peek Inside the Kit (1-Page Sample Preview) -->
+          <div class="kit-preview interactive-peek" id="peekInsideBox">
+            <div class="peek-bar">
+              <span class="peek-eyebrow" id="rcPeekEyebrow">PEEK INSIDE THE KIT · LIVE 1-PAGE SAMPLE PREVIEW</span>
               <div class="kit-manifest">
                 <span>Negotiation_Playbook.pdf</span>
                 <span>Comp_Calculator.xlsx</span>
                 <span>48_Scripts_Notion.csv</span>
                 <span>QuickStart_CheatSheet.pdf</span>
               </div>
+            </div>
+
+            <div class="peek-tabs" role="tablist" aria-label="RaiseCode kit sample tabs">
+              <button type="button" class="peek-tab active" role="tab" aria-selected="true" data-rc-tab="calc" data-umami-event="kit-preview" id="rcTabCalc">01 · Comp Calc XLSX</button>
+              <button type="button" class="peek-tab" role="tab" aria-selected="false" data-rc-tab="sheet" data-umami-event="kit-preview" id="rcTabSheet">02 · 1-Page Desk Sheet</button>
+              <button type="button" class="peek-tab" role="tab" aria-selected="false" data-rc-tab="scripts" data-umami-event="kit-preview" id="rcTabScripts">03 · Verbatim EN/KO Scripts</button>
+            </div>
+
+            <!-- Tab 1: Interactive Comp Calculator Preview -->
+            <div class="peek-pane" id="rcPaneCalc" role="tabpanel">
+              <div class="rc-peek-controls">
+                <div class="rc-preset-group" role="group" aria-label="Raise ask scenario">
+                  <button type="button" class="rc-preset" data-bump="0.08" data-umami-event="kit-preview">+8% Standard</button>
+                  <button type="button" class="rc-preset active" data-bump="0.14" data-umami-event="kit-preview">+14% Calibration</button>
+                  <button type="button" class="rc-preset" data-bump="0.22" data-umami-event="kit-preview">+22% Competing Offer</button>
+                </div>
+                <label class="rc-slider-wrap" for="rcPeekBase">
+                  <span>Base Salary: <strong id="rcPeekBaseVal">$120,000</strong></span>
+                  <input type="range" id="rcPeekBase" min="50000" max="250000" step="5000" value="120000" />
+                </label>
+              </div>
+              <div class="rc-peek-grid">
+                <div class="rc-metric">
+                  <span>Year-1 Raise Gain</span>
+                  <strong id="rcPeekYr1">+$16,800</strong>
+                </div>
+                <div class="rc-metric highlight">
+                  <span>5-Yr Compounding Gain</span>
+                  <strong id="rcPeekYr5">+$92,830</strong>
+                </div>
+                <div class="rc-metric">
+                  <span>Est. Monthly Net Lift</span>
+                  <strong id="rcPeekMo">+$1,050/mo</strong>
+                </div>
+                <div class="rc-metric">
+                  <span>Kit ROI ($7.20)</span>
+                  <strong id="rcPeekRoi">2,333×</strong>
+                </div>
+              </div>
+              <p class="kit-locked-note">Live sample of Sheet 01 in <code>RaiseCode_2027_Comp_Calculator.xlsx</code> — full workbook models equity, bonus, tax brackets &amp; counter-offers.</p>
+            </div>
+
+            <!-- Tab 2: 1-Page Printable Pre-Meeting Desk Cheat Sheet Preview -->
+            <div class="peek-pane" id="rcPaneSheet" role="tabpanel" hidden>
+              <div class="rc-sheet-card">
+                <div class="rc-sheet-header">
+                  <span>QUIETSTACK LABS · 1-PAGE PRE-MEETING DESK CHEAT SHEET (PDF SAMPLE)</span>
+                  <strong>30-Day Merit Cycle Playbook &amp; Live Call Objection Pivots</strong>
+                </div>
+                <div class="rc-timeline-grid">
+                  <div class="rc-tcell"><small>DAY -30</small><strong>Seed Scope</strong><p>Book 15m alignment before budgets lock; surface expanded impact early.</p></div>
+                  <div class="rc-tcell"><small>DAY -21</small><strong>Brag-Doc Memo</strong><p>Send 1-page quantified ROI summary (revenue, savings, reliability).</p></div>
+                  <div class="rc-tcell"><small>DAY -14</small><strong>Market Anchor</strong><p>Present p50–p75 external comp band constructively—never an ultimatum.</p></div>
+                  <div class="rc-tcell"><small>DAY 0 CALL</small><strong>Frozen-Budget Pivot</strong><p>If base is capped, pivot immediately to sign-on bonus, RSU grant, or 90-day review.</p></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Verbatim EN/KO Scripts -->
+            <div class="peek-pane" id="rcPaneScripts" role="tabpanel" hidden>
               <div class="kit-sample-list">
                 <div class="kit-sample-row">
-                  <div class="kit-sample-meta"><strong>RC-S01</strong> · Pre-Review Seed (Day -30 · Slack/Email)</div>
+                  <div class="kit-sample-meta">
+                    <span><strong>RC-S01</strong> · Pre-Review Seed (Day -30 · Slack/Email)</span>
+                    <button type="button" class="rc-mini-copy" data-rc-copy="Hi [Manager], ahead of 2027 planning I'd love 15 minutes next week to align on my 2026 impact and what next-level scope looks like for Q1." data-umami-event="kit-preview">Copy EN</button>
+                  </div>
                   <p class="kit-sample-en">"Hi [Manager], ahead of 2027 planning I'd love 15 minutes next week to align on my 2026 impact and what next-level scope looks like for Q1."</p>
                   <p class="kit-sample-ko">"[팀장님], 2027년 목표·보상 계획 확정 전에 올해 핵심 성과와 내년 확장 역할을 15분 정도 사전 정렬하고 싶습니다."</p>
                 </div>
                 <div class="kit-sample-row">
-                  <div class="kit-sample-meta"><strong>RC-S02</strong> · Brag-Doc Executive Memo (Day -21 · Email)</div>
+                  <div class="kit-sample-meta">
+                    <span><strong>RC-S02</strong> · Brag-Doc Executive Memo (Day -21 · Email)</span>
+                    <button type="button" class="rc-mini-copy" data-rc-copy="Sharing a crisp 1-page summary of the 3 initiatives I led this year ($[X] revenue/savings, [Y]% efficiency gain) so you have concrete data ahead of calibration." data-umami-event="kit-preview">Copy EN</button>
+                  </div>
                   <p class="kit-sample-en">"Sharing a crisp 1-page summary of the 3 initiatives I led this year ($[X] revenue/savings, [Y]% efficiency gain) so you have concrete data ahead of calibration."</p>
                   <p class="kit-sample-ko">"연말 평가·보상 논의에 참고하실 수 있도록 올해 주도한 핵심 3대 과제(매출/비용 기여 [X], 효율 개선 [Y]%)를 1페이지로 정리해 공유드립니다."</p>
                 </div>
                 <div class="kit-sample-row">
-                  <div class="kit-sample-meta"><strong>RC-S04</strong> · External Benchmark Calibration (Day -14 · Email)</div>
+                  <div class="kit-sample-meta">
+                    <span><strong>RC-S04</strong> · External Benchmark Calibration (Day -14 · Email)</span>
+                    <button type="button" class="rc-mini-copy" data-rc-copy="As we prepare for 2027 compensation cycles, I pulled current peer market data for my scope—happy to walk through it constructively in our 1:1." data-umami-event="kit-preview">Copy EN</button>
+                  </div>
                   <p class="kit-sample-en">"As we prepare for 2027 compensation cycles, I pulled current peer market data for my scope—happy to walk through it constructively in our 1:1."</p>
                   <p class="kit-sample-ko">"2027년 보상 논의를 앞두고 동일 직무·연차 시장 벤치마크를 정리해 두었습니다. 1:1에서 건설적으로 함께 살펴보고 싶습니다."</p>
                 </div>
               </div>
               <p class="kit-locked-note">+ 45 more scripts (frozen-budget pivots, competing-offer counters, equity/remote trade-offs &amp; 10 manager objection rebuttals) unlocked in the instant ZIP.</p>
             </div>
-          </details>
+          </div>
         </div>
         <aside class="price-card">
           <span class="cyber-pill" data-i18n="cyberPill">Cyber Week 40% Off · Code CYBER40</span>
@@ -287,6 +357,13 @@
           <a id="buyCta" class="cta-link" href="https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40" target="_blank" rel="noopener noreferrer" data-i18n="buyCta" data-umami-event="gumroad-click">
             Get the Full 2027 Raise Playbook Kit →
           </a>
+          <div class="starter-cta-divider">
+            <span id="rcStarterOr">OR START FREE ($0+ PWYW · $5 SUGGESTED)</span>
+          </div>
+          <a id="starterCta" class="cta-link-starter" href="https://playmaster72.gumroad.com/l/cashcode-starter-2027" target="_blank" rel="noopener noreferrer" data-umami-event="starter-click">
+            Get $0+ Free Starter Kit (XLSX + 1p PDF) →
+          </a>
+          <p class="starter-subnote" id="rcStarterNote">Locked 10-Offer Side-Income Calculator + 48H Launch Sheet · Build backup leverage while negotiating your raise.</p>
           <p class="guarantee" data-i18n="guarantee">Secure Gumroad checkout · Instant files · Zero subscriptions</p>
         </aside>
       </div>
@@ -297,6 +374,7 @@
     <div class="footer-grid">
       <div><strong>QuietStack Labs</strong> · RaiseCode 2027</div>
       <div class="footer-links">
+        <a href="https://quietstack-labs.github.io/cashcode-2027/" target="_blank" rel="noopener">CashCode 2027</a>
         <a href="https://quietstack-labs.github.io/glowcode-2027/" target="_blank" rel="noopener">GlowCode 2027</a>
         <a href="https://quietstack-labs.github.io/fatecard-2027/" target="_blank" rel="noopener">FateCard 2027</a>
         <a href="https://quietstack-labs.github.io/lovecode-2027/" target="_blank" rel="noopener">LoveCode 2027</a>
