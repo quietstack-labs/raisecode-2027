@@ -1,0 +1,3 @@
+# Paid kit files are delivered through Gumroad and must never be committed here.
+release/
+*.zip
