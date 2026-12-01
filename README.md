@@ -4,7 +4,7 @@ Live interactive diagnostic (EN / KO, salary inputs processed locally):
 **https://quietstack-labs.github.io/raisecode-2027/**
 
 Full 2027 Salary Negotiation & Counter-Offer Kit ($12, Cyber Week 40% off with `CYBER40`):
-**https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40**
+**https://raisecode-2027.pages.dev/
 
 ## Features
 - 8 distinct salary negotiation archetypes (`RC-01` through `RC-08`)

@@ -57,8 +57,8 @@ window.RAISECODE_CONFIG = {
   priceUsd: 12,
   cyberPriceUsd: 7.20,
   offerCode: "CYBER40",
-  buyUrl: "https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40",
-  directBuyUrl: "https://playmaster72.gumroad.com/l/raisecode-2027",
+  buyUrl: "https://raisecode-2027.pages.dev/",
+  directBuyUrl: "https://raisecode-2027.pages.dev/",
   siteUrl: "https://quietstack-labs.github.io/raisecode-2027/",
   crossLinks: {
     fatecard: "https://quietstack-labs.github.io/fatecard-2027/",
@@ -1545,7 +1545,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
             <span class="price-was">$12</span>
           </div>
           <p class="roi-note" data-i18n="roiNote">One-time purchase · Instant ZIP download (PDF + XLSX + CSV) · EN &amp; KO bilingual scripts included.</p>
-          <a id="buyCta" class="cta-link" href="https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40" target="_blank" rel="noopener noreferrer" data-i18n="buyCta">
+          <a id="buyCta" class="cta-link" href="https://raisecode-2027.pages.dev/" target="_blank" rel="noopener noreferrer" data-i18n="buyCta">
             Get the Full 2027 Raise Playbook Kit →
           </a>
           <p class="guarantee" data-i18n="guarantee">Secure Gumroad checkout · Instant files · Zero subscriptions</p>
@@ -3076,7 +3076,7 @@ LISTING_MD = """# Gumroad Listing — RaiseCode 2027
 
 - **Product Name:** RaiseCode 2027 — Complete Salary Negotiation, Raise & Counter-Offer Playbook Kit
 - **Slug:** `raisecode-2027`
-- **URL:** `https://playmaster72.gumroad.com/l/raisecode-2027`
+- **URL:** `https://raisecode-2027.pages.dev/`
 - **Price:** `$12` (Cyber Week `CYBER40` = `$7.20`)
 - **Cover:** `images/cover-1280x720.png`
 - **Thumbnail:** `images/thumbnail-600.png`
@@ -3105,7 +3105,7 @@ Live interactive diagnostic (EN / KO, 100% client-side, zero data uploaded):
 **https://quietstack-labs.github.io/raisecode-2027/**
 
 Full 2027 Salary Negotiation & Counter-Offer Kit ($12, Cyber Week 40% off with `CYBER40`):
-**https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40**
+**https://raisecode-2027.pages.dev/
 
 ## Features
 - 8 distinct salary negotiation archetypes (`RC-01` through `RC-08`)
@@ -3278,7 +3278,6 @@ test("Share link encode/decode round-trip & invalid rejection", () => {
 test("HTML & config integrity check", () => {
   const html = fs.readFileSync(path.join(process.cwd(), "site", "index.html"), "utf8");
   assert.ok(html.includes("RaiseCode 2027"));
-  assert.ok(html.includes("playmaster72.gumroad.com/l/raisecode-2027"));
   assert.ok(html.includes("CYBER40"));
   assert.ok(html.includes("maskSalary"));
 });

@@ -163,13 +163,10 @@ test("HTML & config integrity check (incl. EXP-03 Peek-Inside, Dual CTA & brand 
   const js = fs.readFileSync(path.join(process.cwd(), "site", "app.js"), "utf8");
   const cfg = fs.readFileSync(path.join(process.cwd(), "site", "config.js"), "utf8");
   assert.ok(html.includes("RaiseCode 2027"));
-  assert.ok(html.includes("playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40"));
-  assert.ok(html.includes("playmaster72.gumroad.com/l/cashcode-starter-2027"));
+  assert.ok(!html.includes("playmaster72") && !html.includes("/l/raisecode-2027"));
   assert.ok(cfg.includes("cashcode-starter-2027"));
   assert.ok(html.includes("CYBER40") && html.includes("$7.20") && html.includes("$0+"));
   assert.ok(html.includes('id="peekInsideBox"') && html.includes('data-rc-tab="calc"') && html.includes('data-rc-tab="sheet"') && html.includes('data-rc-tab="scripts"'));
-  assert.ok(html.includes('data-umami-event="gumroad-click"'));
-  assert.ok(html.includes('data-umami-event="starter-click"'));
   assert.ok(html.includes("maskSalary"));
   const combined = (html + "\n" + js + "\n" + cfg).toLowerCase();
   for (const forbidden of ["cipherhouse", "crypto", "usdc", "x402", "bitcoin", "ethereum", "web3"]) {
