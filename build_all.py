@@ -55,8 +55,6 @@ CONFIG_JS = r"""// RaiseCode 2027 — Configuration
 window.RAISECODE_CONFIG = {
   productName: "RaiseCode 2027",
   priceUsd: 12,
-  cyberPriceUsd: 7.20,
-  offerCode: "CYBER40",
   buyUrl: "https://raisecode-2027.pages.dev/",
   directBuyUrl: "https://raisecode-2027.pages.dev/",
   siteUrl: "https://quietstack-labs.github.io/raisecode-2027/",
@@ -1178,19 +1176,6 @@ h1 {
   border-radius: var(--radius);
 }
 
-.cyber-pill {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: var(--accent);
-  color: #FDFBF7;
-  padding: 4px 9px;
-  border-radius: 2px;
-  margin-bottom: 12px;
-}
 
 .price-line {
   display: flex;
@@ -1362,7 +1347,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
             </div>
             <div class="ledger-row">
               <span data-i18n="ledger4Label">Full 2027 Playbook Kit</span>
-              <strong class="accent">$7.20 <small style="font-weight:500;color:#57534B;">(CYBER40)</small></strong>
+              <strong class="accent">$12</strong>
             </div>
           </aside>
         </div>
@@ -1539,10 +1524,8 @@ INDEX_HTML = r"""<!DOCTYPE html>
           </ul>
         </div>
         <aside class="price-card">
-          <span class="cyber-pill" data-i18n="cyberPill">Cyber Week 40% Off · Code CYBER40</span>
           <div class="price-line">
-            <span class="price-now">$7.20</span>
-            <span class="price-was">$12</span>
+            <span class="price-now">$12</span>
           </div>
           <p class="roi-note" data-i18n="roiNote">One-time purchase · Instant ZIP download (PDF + XLSX + CSV) · EN &amp; KO bilingual scripts included.</p>
           <a id="buyCta" class="cta-link" href="https://raisecode-2027.pages.dev/" target="_blank" rel="noopener noreferrer" data-i18n="buyCta">
@@ -1634,7 +1617,6 @@ APP_JS = r"""// RaiseCode 2027 — UI Controller, Bilingual i18n, and 9:16 / 16:
       deliv2: "<strong>4-Sheet Total Comp &amp; 5-Year Loss Workbook (Excel / Google Sheets)</strong> — Auto-calculating underpaid gap, offer comparison, Brag-Doc ROI log &amp; tracker.",
       deliv3: "<strong>48 Copy-Paste Negotiation Scripts (Notion / CSV, EN + KO)</strong> — Email, Slack, 1:1 opener, frozen-budget pivot, equity &amp; remote-work trade-offs.",
       deliv4: "<strong>1-Page Pre-Meeting Desk Cheat Sheet (PDF)</strong> — Keep open during live calls so you never fold under pressure.",
-      cyberPill: "Cyber Week 40% Off · Code CYBER40",
       roiNote: "One-time purchase · Instant ZIP download (PDF + XLSX + CSV) · EN &amp; KO bilingual scripts included.",
       buyCta: "Get the Full 2027 Raise Playbook Kit →",
       guarantee: "Secure Gumroad checkout · Instant files · Zero subscriptions",
@@ -1696,9 +1678,8 @@ APP_JS = r"""// RaiseCode 2027 — UI Controller, Bilingual i18n, and 9:16 / 16:
       deliv2: "<strong>4시트 총보상·5년 복리 손실 계산기 (Excel / 구글시트)</strong> — 저평가 격차 자동 계산, 이직 오퍼 vs 잔류 비교, 성과 Brag-Doc 트래커.",
       deliv3: "<strong>복사해서 쓰는 48종 협상 스크립트 (Notion / CSV, 영문+국문)</strong> — 이메일·슬랙·1:1 오프너, 예산 동결 돌파, 스톡·리모트 조건 협상.",
       deliv4: "<strong>협상 직전 1페이지 치트시트 (PDF)</strong> — 면담 직전 책상·화면에 띄워두고 흔들리지 않는 5단계 체크리스트.",
-      cyberPill: "사이버위크 40% 할인 · 코드 CYBER40",
       roiNote: "1회 결제 · 즉시 ZIP 다운로드 (PDF + XLSX + CSV) · 영문+국문 스크립트 모두 포함",
-      buyCta: "2027 연봉협상 풀 플레이북 키트 받기 ($7.20) →",
+      buyCta: "2027 연봉협상 풀 플레이북 키트 받기 ($12) →",
       guarantee: "Gumroad 안전 결제 · 즉시 파일 다운로드 · 정기구독 없음",
       disclaimer: "안내: 제시된 시장 밴드는 연봉 협상 준비를 위한 교육용 참고 모델이며 법률·세무·재무 자문이 아닙니다. 입력하신 모든 연봉 정보는 브라우저 내부에서만 계산되며 외부 서버로 전송·저장되지 않습니다.",
       levels: ["주니어 (0~2년차)", "미드레벨 (3~5년차)", "시니어 (6~9년차)", "스태프 / 리드 (10년차+)", "매니저 / 디렉터"],
@@ -3077,7 +3058,7 @@ LISTING_MD = """# Gumroad Listing — RaiseCode 2027
 - **Product Name:** RaiseCode 2027 — Complete Salary Negotiation, Raise & Counter-Offer Playbook Kit
 - **Slug:** `raisecode-2027`
 - **URL:** `https://raisecode-2027.pages.dev/`
-- **Price:** `$12` (Cyber Week `CYBER40` = `$7.20`)
+- **Price:** `$12` 
 - **Cover:** `images/cover-1280x720.png`
 - **Thumbnail:** `images/thumbnail-600.png`
 - **Release ZIP:** `release/raisecode-2027-v1.0.zip`
@@ -3104,7 +3085,7 @@ README_MD = """# RaiseCode 2027 — Salary Leverage Decoder & Negotiation Playbo
 Live interactive diagnostic (EN / KO, 100% client-side, zero data uploaded):
 **https://quietstack-labs.github.io/raisecode-2027/**
 
-Full 2027 Salary Negotiation & Counter-Offer Kit ($12, Cyber Week 40% off with `CYBER40`):
+Full 2027 Salary Negotiation & Counter-Offer Kit ($12):
 **https://raisecode-2027.pages.dev/
 
 ## Features
@@ -3278,7 +3259,7 @@ test("Share link encode/decode round-trip & invalid rejection", () => {
 test("HTML & config integrity check", () => {
   const html = fs.readFileSync(path.join(process.cwd(), "site", "index.html"), "utf8");
   assert.ok(html.includes("RaiseCode 2027"));
-  assert.ok(html.includes("CYBER40"));
+  assert.ok(!/cyber/i.test(html));
   assert.ok(html.includes("maskSalary"));
 });
 

@@ -3,7 +3,7 @@
 - **Product Name:** RaiseCode 2027 — Complete Salary Negotiation, Raise & Counter-Offer Playbook Kit
 - **Slug:** `raisecode-2027`
 - **URL:** `https://raisecode-2027.pages.dev/`
-- **Price:** `$12` (Cyber Week `CYBER40` = `$7.20`)
+- **Price:** `$12`
 - **Cover:** `images/cover-1280x720.png`
 - **Thumbnail:** `images/thumbnail-600.png`
 - **Release ZIP:** `release/raisecode-2027-v1.0.zip`

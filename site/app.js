@@ -58,7 +58,6 @@
       deliv2: "<strong>4-Sheet Total Comp &amp; 5-Year Loss Workbook (Excel / Google Sheets)</strong> — Auto-calculating underpaid gap, offer comparison, Brag-Doc ROI log &amp; tracker.",
       deliv3: "<strong>48 Copy-Paste Negotiation Scripts (Notion / CSV, EN + KO)</strong> — Email, Slack, 1:1 opener, frozen-budget pivot, equity &amp; remote-work trade-offs.",
       deliv4: "<strong>1-Page Pre-Meeting Desk Cheat Sheet (PDF)</strong> — Keep open during live calls so you never fold under pressure.",
-      cyberPill: "Cyber Week 40% Off · Code CYBER40",
       roiNote: "One-time purchase · Instant ZIP download (PDF + XLSX + CSV) · EN &amp; KO bilingual scripts included.",
       buyCta: "Get the Full 2027 Raise Playbook Kit →",
       guarantee: "Secure Gumroad checkout · Instant files · Zero subscriptions",
@@ -122,9 +121,8 @@
       deliv2: "<strong>4시트 총보상·5년 복리 손실 계산기 (Excel / 구글시트)</strong> — 저평가 격차 자동 계산, 이직 오퍼 vs 잔류 비교, 성과 Brag-Doc 트래커.",
       deliv3: "<strong>복사해서 쓰는 48종 협상 스크립트 (Notion / CSV, 영문+국문)</strong> — 이메일·슬랙·1:1 오프너, 예산 동결 돌파, 스톡·리모트 조건 협상.",
       deliv4: "<strong>협상 직전 1페이지 치트시트 (PDF)</strong> — 면담 직전 책상·화면에 띄워두고 흔들리지 않는 5단계 체크리스트.",
-      cyberPill: "사이버위크 40% 할인 · 코드 CYBER40",
       roiNote: "1회 결제 · 즉시 ZIP 다운로드 (PDF + XLSX + CSV) · 영문+국문 스크립트 모두 포함",
-      buyCta: "2027 연봉협상 풀 플레이북 키트 받기 ($7.20) →",
+      buyCta: "2027 연봉협상 풀 플레이북 키트 받기 ($12) →",
       guarantee: "Gumroad 안전 결제 · 즉시 파일 다운로드 · 정기구독 없음",
       disclaimer: "안내: 제시된 시장 밴드는 연봉 협상 준비를 위한 교육용 참고 모델이며 법률·세무·재무 자문이 아닙니다. 입력하신 모든 연봉 정보는 브라우저 내부에서만 계산되며 외부 서버로 전송·저장되지 않습니다.",
       levels: ["주니어 (0~2년차)", "미드레벨 (3~5년차)", "시니어 (6~9년차)", "스태프 / 리드 (10년차+)", "매니저 / 디렉터"],
@@ -588,7 +586,7 @@
     for (let y = 0; y < 5; y++) yr5 += yr1 * Math.pow(1.05, y);
     yr5 = Math.round(yr5);
     const monthlyNet = Math.round((yr1 * 0.75) / 12);
-    const roi = Math.round(yr1 / 7.2);
+    const roi = Math.round(yr1 / 12);
     document.getElementById("rcPeekBaseVal").textContent = `$${base.toLocaleString("en-US")}`;
     document.getElementById("rcPeekYr1").textContent = `+$${yr1.toLocaleString("en-US")}`;
     document.getElementById("rcPeekYr5").textContent = `+$${yr5.toLocaleString("en-US")}`;

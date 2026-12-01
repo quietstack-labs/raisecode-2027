@@ -2,8 +2,6 @@
 window.RAISECODE_CONFIG = {
   productName: "RaiseCode 2027",
   priceUsd: 12,
-  cyberPriceUsd: 7.20,
-  offerCode: "CYBER40",
   buyUrl: "https://raisecode-2027.pages.dev/",
   directBuyUrl: "https://raisecode-2027.pages.dev/",
   // EXP-03 PWYW $0+ Starter Kit link placeholder (slug: cashcode-starter-2027)

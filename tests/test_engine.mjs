@@ -165,7 +165,7 @@ test("HTML & config integrity check (incl. EXP-03 Peek-Inside, Dual CTA & brand 
   assert.ok(html.includes("RaiseCode 2027"));
   assert.ok(!html.includes("playmaster72") && !html.includes("/l/raisecode-2027"));
   assert.ok(cfg.includes("cashcode-starter-2027"));
-  assert.ok(html.includes("CYBER40") && html.includes("$7.20") && html.includes("$0+"));
+  assert.ok(!/cyber|\$7\.20/i.test(html) && html.includes("$12") && html.includes("$0+"));
   assert.ok(html.includes('id="peekInsideBox"') && html.includes('data-rc-tab="calc"') && html.includes('data-rc-tab="sheet"') && html.includes('data-rc-tab="scripts"'));
   assert.ok(html.includes("maskSalary"));
   const combined = (html + "\n" + js + "\n" + cfg).toLowerCase();
